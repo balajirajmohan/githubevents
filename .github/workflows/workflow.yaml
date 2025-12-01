@@ -1,0 +1,9 @@
+name: eventsworkflow
+on: push
+jobs:
+ test:
+    runs-on: ubuntu-latest
+    
+    steps:
+            - name: test
+              run: ls -lrth
