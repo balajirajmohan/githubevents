@@ -1,5 +1,11 @@
 name: eventsworkflow
-on: push
+on:
+ workflow_dispatch:
+ pull_request:
+    types:
+        - opened
+        
+
 jobs:
  test:
     runs-on: ubuntu-latest
@@ -7,3 +13,7 @@ jobs:
     steps:
             - name: test
               run: ls -lrth
+            
+
+
+    
